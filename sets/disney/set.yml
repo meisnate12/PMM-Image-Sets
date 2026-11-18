@@ -371,6 +371,10 @@ sections:
       - "Jungle Book"
       - "Jungle Book Collection"
       - "The Jungle Book"
+      "The Jungle Book (Animated) Collection":
+      - "Jungle Book (Animated)"
+      - "Jungle Book (Animated) Collection"
+      - "The Jungle Book (Animated)"
     movies:
       "The Jungle Book (1967)": 9325
       "The Jungle Book (1994)": 10714

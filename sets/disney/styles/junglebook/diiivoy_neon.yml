@@ -6,6 +6,7 @@ info:
   complete: true
 collections:
   "The Jungle Book Collection": {tpdb_poster: 156542}
+  "The Jungle Book (Animated) Collection": {tpdb_poster: 156542}
 movies:
   "The Jungle Book (1967)": {tpdb_poster: 156191}
   "The Jungle Book (1994)": {tpdb_poster: 159361}

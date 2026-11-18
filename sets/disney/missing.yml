@@ -542,6 +542,7 @@ junglebook:
   agon024:
     collections:
       "The Jungle Book Collection": {tpdb_poster: null, url_poster: null}
+      "The Jungle Book (Animated) Collection": {tpdb_poster: null, url_poster: null}
     movies:
       "The Jungle Book 2 (2003)": {tpdb_poster: null, url_poster: null}
     shows:
@@ -549,6 +550,7 @@ junglebook:
   dannybeaton:
     collections:
       "The Jungle Book Collection": {tpdb_poster: null, url_poster: null}
+      "The Jungle Book (Animated) Collection": {tpdb_poster: null, url_poster: null}
     movies:
       "The Jungle Book (1994)": {tpdb_poster: null, url_poster: null}
       "The Jungle Book 2 (2003)": {tpdb_poster: null, url_poster: null}
@@ -556,6 +558,8 @@ junglebook:
     shows:
       "Jungle Cubs (1996)": {tpdb_poster: null, url_poster: null}
   diiivoy:
+    collections:
+      "The Jungle Book (Animated) Collection": {tpdb_poster: null, url_poster: null}
     shows:
       "Jungle Cubs (1996)": {tpdb_poster: null, url_poster: null}
   diiivoy_neon:
@@ -564,6 +568,7 @@ junglebook:
   faufan:
     collections:
       "The Jungle Book Collection": {tpdb_poster: null, url_poster: null}
+      "The Jungle Book (Animated) Collection": {tpdb_poster: null, url_poster: null}
     movies:
       "The Jungle Book (1994)": {tpdb_poster: null, url_poster: null}
       "The Jungle Book 2 (2003)": {tpdb_poster: null, url_poster: null}
@@ -573,6 +578,7 @@ junglebook:
   rhj:
     collections:
       "The Jungle Book Collection": {tpdb_poster: null, url_poster: null}
+      "The Jungle Book (Animated) Collection": {tpdb_poster: null, url_poster: null}
     movies:
       "The Jungle Book (1994)": {tpdb_poster: null, url_poster: null}
       "The Jungle Book 2 (2003)": {tpdb_poster: null, url_poster: null}
@@ -582,6 +588,7 @@ junglebook:
   rhj2:
     collections:
       "The Jungle Book Collection": {tpdb_poster: null, url_poster: null}
+      "The Jungle Book (Animated) Collection": {tpdb_poster: null, url_poster: null}
     movies:
       "The Jungle Book (1994)": {tpdb_poster: null, url_poster: null}
       "The Jungle Book 2 (2003)": {tpdb_poster: null, url_poster: null}
