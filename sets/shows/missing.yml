@@ -57,31 +57,11 @@ last_of_us:
         seasons:
           2: {tpdb_poster: null, url_poster: null}
 simpsons:
-  agon024:
-    shows:
-      "The Simpsons (1989)":
-        seasons:
-          39: {tpdb_poster: null, url_poster: null}
-          40: {tpdb_poster: null, url_poster: null}
-          41: {tpdb_poster: null, url_poster: null}
-          42: {tpdb_poster: null, url_poster: null}
-          43: {tpdb_poster: null, url_poster: null}
-          44: {tpdb_poster: null, url_poster: null}
-          45: {tpdb_poster: null, url_poster: null}
-          46: {tpdb_poster: null, url_poster: null}
   silvz:
     shows:
       "The Simpsons (1989)":
         seasons:
           38: {tpdb_poster: null, url_poster: null}
-          39: {tpdb_poster: null, url_poster: null}
-          40: {tpdb_poster: null, url_poster: null}
-          41: {tpdb_poster: null, url_poster: null}
-          42: {tpdb_poster: null, url_poster: null}
-          43: {tpdb_poster: null, url_poster: null}
-          44: {tpdb_poster: null, url_poster: null}
-          45: {tpdb_poster: null, url_poster: null}
-          46: {tpdb_poster: null, url_poster: null}
 southpark:
   agon024:
     shows:
