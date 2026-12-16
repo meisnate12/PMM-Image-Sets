@@ -9,12 +9,22 @@ antman:
     collections:
       "Ant-Man Collection": {tpdb_poster: null, url_poster: null}
 avengers:
+  diiivoy_neon:
+    movies:
+      "Avengers: Doomsday (2026)": {tpdb_poster: null, url_poster: null}
+  diiivoy:
+    movies:
+      "Avengers: Doomsday (2026)": {tpdb_poster: null, url_poster: null}
   rhj:
     collections:
       "The Avengers Collection": {tpdb_poster: null, url_poster: null}
+    movies:
+      "Avengers: Doomsday (2026)": {tpdb_poster: null, url_poster: null}
   rhj2:
     collections:
       "The Avengers Collection": {tpdb_poster: null, url_poster: null}
+    movies:
+      "Avengers: Doomsday (2026)": {tpdb_poster: null, url_poster: null}
 blackpanther:
   rhj:
     collections:
