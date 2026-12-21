@@ -22,13 +22,11 @@ madagascar:
 shrek:
   diiivoy_neon:
     movies:
-      "Shrek in the Swamp Karaoke Dance Party (2001)": {tpdb_poster: null, url_poster: null}
-      "Far Far Away Idol (2004)": {tpdb_poster: null, url_poster: null}
       "Shrek 3-D (2004)": {tpdb_poster: null, url_poster: null}
+      "Far Far Away Idol (2004)": {tpdb_poster: null, url_poster: null}
       "Shrek the Halls (2007)": {tpdb_poster: null, url_poster: null}
-      "Donkey's Christmas Shrektacular (2010)": {tpdb_poster: null, url_poster: null}
       "Scared Shrekless (2010)": {tpdb_poster: null, url_poster: null}
-      "Shrek's Yule Log (2010)": {tpdb_poster: null, url_poster: null}
+      "Donkey's Christmas Shrektacular (2010)": {tpdb_poster: null, url_poster: null}
       "Thriller Night (2011)": {tpdb_poster: null, url_poster: null}
       "Shrek's Thrilling Tales (2012)": {tpdb_poster: null, url_poster: null}
 spirit:
